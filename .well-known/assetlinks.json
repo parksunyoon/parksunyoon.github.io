@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.parksunyoon.superflyguys",
+      "sha256_cert_fingerprints": [
+        "06:3F:35:69:BD:9E:BA:06:89:9E:01:A2:24:6E:18:5E:F0:A7:BF:57:7B:FF:52:93:D1:1C:AD:E3:DB:12:CA:67"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.parksunyoon.superflyguys.party",
+      "sha256_cert_fingerprints": [
+        "AB:8F:1A:20:91:E2:7D:EA:DA:C7:40:FD:62:83:23:FA:27:C2:8C:9D:46:2B:FE:62:1E:79:E0:CE:2B:7E:5F:DD"
+      ]
+    }
+  }
+]
